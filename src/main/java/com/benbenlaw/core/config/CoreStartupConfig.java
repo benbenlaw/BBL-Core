@@ -11,6 +11,7 @@ public class CoreStartupConfig {
     public static final ModConfigSpec.ConfigValue<Boolean> coloringRecipes;
     public static final ModConfigSpec.ConfigValue<Boolean> enabledVoidProtection;
     public static final ModConfigSpec.ConfigValue<Boolean> enableSaveTheWorld;
+    public static final ModConfigSpec.ConfigValue<Boolean> reloadPacksOnNewWorld;
     public static final ModConfigSpec.ConfigValue<Integer> positionToFixX;
     public static final ModConfigSpec.ConfigValue<Integer> positionToFixY;
     public static final ModConfigSpec.ConfigValue<Integer> positionToFixZ;
@@ -36,6 +37,10 @@ public class CoreStartupConfig {
 
         enableSaveTheWorld = BUILDER.comment("Save the world will try to fix broken world where a block is causing crashes, default = false")
                 .define("Try to Save the world", false);
+
+        reloadPacksOnNewWorld = BUILDER.comment("Force a datapack reload the first time a newly created world is joined, default = false")
+                .comment("Disable this if the reload on first join causes issues")
+                .define("Reload Packs On New World", false);
 
         positionToFixX = BUILDER.comment("X coordinate of block to fix (default = 0)")
                 .define("x", 0);

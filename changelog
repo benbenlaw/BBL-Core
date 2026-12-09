@@ -2,6 +2,9 @@ Changelog BBL Core
 
 //CHECK IN WORLD SPRAYING USES THE TAG SYSTEM
 
+1.3.21
+Added config option "reload packs on new world", this is defaulted to false, enable if using world specific recipes (techopolis 3). Greatly increases initial world creation time
+
 1.3.20
 Actually implemented the banned coloring tags for crafting and in world converting
 
