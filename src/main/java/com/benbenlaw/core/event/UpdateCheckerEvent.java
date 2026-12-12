@@ -2,6 +2,7 @@ package com.benbenlaw.core.event;
 
 import com.benbenlaw.core.Core;
 import com.benbenlaw.core.config.CoreModpackConfig;
+import com.benbenlaw.core.util.GitExcludedClass;
 import com.google.gson.*;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.ClickEvent;
